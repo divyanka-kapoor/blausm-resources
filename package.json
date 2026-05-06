@@ -60,7 +60,7 @@
     "react-test-renderer": "18.3.1",
     "sentiment": "^5.0.2",
     "typescript": "^5.3.3",
-    "uuid": "^11.1.0"
+    "uuid": "^14.0.0"
   },
   "overrides": {
     "basic-ftp": "^5.2.2",
